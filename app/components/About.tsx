@@ -37,7 +37,7 @@ export const About = () => {
               Wiedza poparta nauką, podejście oparte na empatii
             </h2>
             <p className="text-stone-700 leading-relaxed text-base">
-              Nazywam się <strong>dr Dominika Czajkowska-Ziobrowska</strong>. Od lat łączę pracę naukowo-dydaktyczną z codzienną praktyką terapeutyczną w Plewiskach, pomagając dzieciom, młodzieży oraz dorosłym w przełamywaniu barier w komunikacji.
+              Nazywam się <strong>Dominika Czajkowska-Ziobrowska</strong>. Od lat łączę pracę naukowo-dydaktyczną z codzienną praktyką terapeutyczną w Plewiskach, pomagając dzieciom, młodzieży oraz dorosłym w przełamywaniu barier w komunikacji.
             </p>
             <p className="text-stone-600 leading-relaxed text-sm">
               Moje podejście opiera się na zrozumieniu, że za każdą trudnością z mową kryją się emocje i potrzeba poczucia bezpieczeństwa. Podczas zajęć dbam o atmosferę, w której pacjent nie czuje się oceniany, lecz akceptowany i prowadzony krok po kroku.

@@ -76,7 +76,7 @@ export const Hero = () => {
             
             <div className="relative w-full h-60 md:h-64 rounded-2xl overflow-hidden mb-5 border border-stone-100">
               <img 
-                src="https://images.unsplash.com/photo-1576765608535-5f04d1e3f289?auto=format&fit=crop&w=800&q=80" 
+                src="/work.jpg" 
                 alt="Gabinet logopedyczny Transformatio" 
                 className="w-full h-full object-cover"
               />
